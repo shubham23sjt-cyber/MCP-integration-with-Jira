@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "jira": {
+      "command": "python",
+      "args": ["C:\\Users\\admin\\OneDrive\\Desktop\\finalmcp\\jira-mcp-server\\jira_mcp.py"],
+      "env": {
+        "JIRA_URL": "JIRA_URL",
+        "JIRA_EMAIL": "JIRA_EMAIL",
+        "JIRA_API_TOKEN": "Your_token here"
+      }
+    }
+  }
+}

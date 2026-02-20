@@ -1,0 +1,4 @@
+.env
+*.env
+config.json
+claude_desktop_config.json
